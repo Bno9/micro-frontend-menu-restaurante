@@ -14,6 +14,7 @@ export default function Cardapio({ onAdicionar }) {
       return;
     }
 
+    // Envia um evento global para o micro-pedido escutar.
     window.dispatchEvent(
       new CustomEvent('pedido:adicionar-item', { detail: prato })
     );
